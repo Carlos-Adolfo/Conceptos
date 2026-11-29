@@ -100,9 +100,9 @@ procs              memory                         swap                io        
 #swap: Muestra el movimiento de datos entre la memoria RAM y la Swap.
 -si: swap in. Cantidad de datos que Linux trae de la memoria swap hacia la RAM
 -so: swap out. Cantidad de datos que Linux trae de la memoria RAM hacia la swap
-#io: 
--bi: 
--bo: 
+#io: input/output. Muestra información sobre la transferencia de datos con dispositivos de almacenamiento, como discos.
+-bi: blocks in. Registra las operaciones de lectura de datos que ingresan desde dispositivos de almacenamiento.
+-bo: blocks out. Registra las operaciones de escritura de datos que se envían hacia dispositivos de almacenamiento.
 #system: 
 -in: 
 -cs: 
