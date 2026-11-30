@@ -104,14 +104,15 @@ procs              memory                         swap                io        
 -bi: blocks in. Registra las operaciones de lectura de datos que ingresan desde dispositivos de almacenamiento.
 -bo: blocks out. Registra las operaciones de escritura de datos que se envían hacia dispositivos de almacenamiento.
 #system: 
--in: 
--cs: 
-#cpu: 
--us: 
--sy: 
--id: 
--wa: 
+-in: Registra la cantidad de señales de interrupcion
+-cs: Registra la cantidad de cambios de contexto
+#cpu: Distribucion del tiempo de procesamiento del CPU, es en porcentajes
+-us: Tiempo que la CPU está ejecutando instrucciones de programas en espacio de usuario
+-sy: Indica el porcentaje de tiempo que la CPU está ejecutando código del kernel de Linux, realizando tareas del sistema operativo.
+-id: idle. Inactivo
+-wa: Indica el porcentaje de tiempo que la CPU estuvo esperando operaciones de entrada/salida, principalmente relacionadas con dispositivos de almacenamiento.
 -------------------------------------------------------------------
+
 -------------------------------------------------------------------
 -------------------------------------------------------------------
 -------------------------------------------------------------------
